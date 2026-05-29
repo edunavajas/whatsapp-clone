@@ -1,0 +1,30 @@
+database/migrations/20260529161454_create-chat-rooms-and-messages.sql
+  s_8d11666c0e7c60::t_7402e67a30a310 120-130
+  s_bb09b40aa00e94::t_97afbdcc9ae457 1-119,131-161
+database/migrations/20260529161502_configure-chat-realtime.sql
+  s_bb09b40aa00e94::t_85270ffcb08e71 1-71
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.2",
+  "base_commit_sha": "094c570708a564dcb7e5c57ac249ffca8606e23c",
+  "prompts": {},
+  "sessions": {
+    "s_8d11666c0e7c60": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_18b49a30fffeVcC4Uge4Kyc87b",
+        "model": "k2p6"
+      },
+      "human_author": "Edu Navajas <eduardonco@ext.inditex.com>"
+    },
+    "s_bb09b40aa00e94": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_18b7d0321ffeRKo16RLfP0EM0K",
+        "model": "k2p6"
+      },
+      "human_author": "Edu Navajas <eduardonco@ext.inditex.com>"
+    }
+  }
+}
