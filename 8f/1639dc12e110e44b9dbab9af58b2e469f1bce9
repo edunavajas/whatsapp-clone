@@ -1,0 +1,102 @@
+src/features/chat/chat-shell.tsx
+  s_f382a6db51b25c::t_7400ef629306fb 178
+  s_8d11666c0e7c60::t_236c97842a8bec 137,140
+  s_25d9a29e8387c2::t_1090de06f4946f 193-194,197
+  s_043ced143c88ec::t_1a24ff9c789f2f 11,130,209,217-219
+  s_c93fd31e9540b5::t_7fdb6b7485f98e 1-2,4-10,12-116,131-136,138-139,141-147,149,151-156,158-166,168,170-176,179-181,183-192,195-196,198-208,210-216
+  s_8d11666c0e7c60::t_53156e23658125 3
+  s_25d9a29e8387c2::t_79855b735fb08d 148,150,157,167,169,177,182
+  s_8d11666c0e7c60::t_a15145c9c1c5ca 117-129
+src/styles/index.css
+  s_e8673222448e82::t_55d886d1413102 6,8-32,34,36-43
+  s_25d9a29e8387c2::t_322c868693fec9 1-2
+  s_25d9a29e8387c2::t_18f0b93f9792af 45-69
+  s_043ced143c88ec::t_eded867bc357cf 3-5,7,33,35,44,70
+src/features/chat/message-list.tsx
+  s_25d9a29e8387c2::t_05fae2bd5871ef 87-89,93-96
+  s_25d9a29e8387c2::t_b441e2d6de2a2e 124,126,131,133-134,139
+  s_c93fd31e9540b5::t_ff3a380b735fb7 1-86,90-92,97-123,125,127-130,132,135-138,140-152
+src/features/chat/message-composer.tsx
+  s_c93fd31e9540b5::t_95d8800b90f51b 1-38,40-66
+  s_25d9a29e8387c2::t_4b608cb78bdc7c 39
+src/features/chat/use-room-subscription.ts
+  s_c93fd31e9540b5::t_cd32cfc0de3225 1-52
+src/features/chat/api.ts
+  s_c93fd31e9540b5::t_fc953317069d24 1-53,61-62,64-72,86-89,97-98,100-107
+  s_f382a6db51b25c::t_444521aee14852 54-60,63
+  s_25d9a29e8387c2::t_8bb9ae7db4ee0b 90-96,99
+  s_8d11666c0e7c60::t_8f4671c0caea24 73-85
+src/features/chat/room-list.tsx
+  s_8d11666c0e7c60::t_75ef9e008370b2 7,10
+  s_25d9a29e8387c2::t_816121e4e81ed6 43,45,48-57,60
+  s_8d11666c0e7c60::t_13da3d7694594d 14
+  s_8d11666c0e7c60::t_0eba28418a00e0 61-92,103-117,120-121
+  s_c93fd31e9540b5::t_34d5dda1f34574 2-6,8-9,11-13,15-42,44,46-47,58-59,118-119,122-139
+  s_f382a6db51b25c::t_38ef69316520bd 93-102
+  s_c93fd31e9540b5::t_c93181899942ff 1
+src/features/chat/room-create-dialog.tsx
+  s_25d9a29e8387c2::t_956752d2759b7a 81
+  s_25d9a29e8387c2::t_c696647f4a6be1 96,98
+  s_25d9a29e8387c2::t_c08a04c11f3857 111
+  s_8d11666c0e7c60::t_96bedc52600faf 52-57,59
+  s_25d9a29e8387c2::t_6ecd2f20d3194e 73-74
+  s_c93fd31e9540b5::t_75142d76efa592 1-51,58,60-72,75-80,82-95,97,99-110,112-140
+src/main.tsx
+  s_043ced143c88ec::t_bc57b1440d4657 1-11
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.2",
+  "base_commit_sha": "8f1639dc12e110e44b9dbab9af58b2e469f1bce9",
+  "prompts": {},
+  "sessions": {
+    "s_043ced143c88ec": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_18b7248cfffe34xcHY1oD2DT6O",
+        "model": "k2p6"
+      },
+      "human_author": "Edu Navajas <eduardonco@ext.inditex.com>"
+    },
+    "s_25d9a29e8387c2": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_18b53ad28ffeVd4v3BpQScaGKs",
+        "model": "k2p6"
+      },
+      "human_author": "Edu Navajas <eduardonco@ext.inditex.com>"
+    },
+    "s_8d11666c0e7c60": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_18b49a30fffeVcC4Uge4Kyc87b",
+        "model": "k2p6"
+      },
+      "human_author": "Edu Navajas <eduardonco@ext.inditex.com>"
+    },
+    "s_c93fd31e9540b5": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_18b5e97deffevhGpkwr1iZvYDE",
+        "model": "k2p6"
+      },
+      "human_author": "Edu Navajas <eduardonco@ext.inditex.com>"
+    },
+    "s_e8673222448e82": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_18b670f72ffewTnAz2Bos1n5qZ",
+        "model": "k2p6"
+      },
+      "human_author": "Edu Navajas <eduardonco@ext.inditex.com>"
+    },
+    "s_f382a6db51b25c": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_18b7e2f64ffezYm2crpXYCLZkR",
+        "model": "k2p6"
+      },
+      "human_author": "Edu Navajas <eduardonco@ext.inditex.com>"
+    }
+  }
+}
