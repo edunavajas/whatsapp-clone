@@ -1,0 +1,46 @@
+tsconfig.json
+  s_043ced143c88ec::t_ece15345a6e79d 1-25
+index.html
+  s_043ced143c88ec::t_55ec2b9b8c0e94 1-12
+tsconfig.node.json
+  s_043ced143c88ec::t_bc04aa4295f5f5 1-10
+.gitignore
+  s_043ced143c88ec::t_9b6e2f448f6bad 2-30
+postcss.config.js
+  s_043ced143c88ec::t_d6dd155d03eb29 1-6
+vite.config.ts
+  s_043ced143c88ec::t_7138f14aa95543 1-16
+src/vite-env.d.ts
+  s_043ced143c88ec::t_140903f5e612ae 1-10
+package.json
+  s_043ced143c88ec::t_24726c3a6e1ea5 1-28
+tailwind.config.js
+  s_043ced143c88ec::t_c9d8d87f1a3cb0 1-7,34-36
+  s_e8673222448e82::t_fd6e771d85e874 8-33
+.env.example
+  s_043ced143c88ec::t_156e6b75ddc32e 1-2
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.2",
+  "base_commit_sha": "6ba77c97c03918831fa97dfc167d447978b7d125",
+  "prompts": {},
+  "sessions": {
+    "s_043ced143c88ec": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_18b7248cfffe34xcHY1oD2DT6O",
+        "model": "k2p6"
+      },
+      "human_author": "Edu Navajas <eduardonco@ext.inditex.com>"
+    },
+    "s_e8673222448e82": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_18b670f72ffewTnAz2Bos1n5qZ",
+        "model": "k2p6"
+      },
+      "human_author": "Edu Navajas <eduardonco@ext.inditex.com>"
+    }
+  }
+}
